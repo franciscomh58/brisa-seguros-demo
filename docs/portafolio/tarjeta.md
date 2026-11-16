@@ -9,6 +9,7 @@ diseño responsive y la navegación accesible.
 **Tecnologías:** Angular · TypeScript · Tailwind CSS.
 
 [Ver caso de estudio](caso-de-estudio.md) ·
+[Read case study in English](case-study.en.md) ·
 [Ver demo](https://demo-brisa.fmejiadev.com/) ·
 [Ver código](https://github.com/franciscomh58/brisa-seguros-demo)
 

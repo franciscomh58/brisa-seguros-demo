@@ -1,5 +1,7 @@
 # Brisa · Una experiencia para explorar seguros
 
+Español · [English](case-study.en.md)
+
 Brisa es un proyecto ficticio de portafolio que reúne un catálogo de seguros,
 una simulación de cotización y contenido editorial en una misma experiencia.
 Su propósito es mostrar cómo una interfaz puede acompañar a una persona desde
@@ -74,10 +76,9 @@ comerciales.
 
 Brisa y sus aseguradoras son ficticias. No hay backend, persistencia de
 respuestas, envío de formularios, contratación ni pagos; el contacto es
-demostrativo. Al revisar el despliegue se detectó que el acceso directo al
-cotizador devuelve un 404 de Azure. Mientras se corrige esa configuración,
-el recorrido puede iniciarse desde la portada y continuar mediante los
-enlaces internos del sitio.
+demostrativo. El cotizador utiliza importes fijos de muestra y no evalúa riesgo
+ni elegibilidad. El proyecto no ofrece cotizaciones reales ni permite contratar
+coberturas.
 
 ![Página completa del blog de Brisa con cuatro artículos y sus portadas ilustradas.](capturas/brisa-blog.webp)
 

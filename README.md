@@ -9,6 +9,7 @@ reales.
 
 [Ver demo](https://demo-brisa.fmejiadev.com/) ·
 [Caso de estudio](docs/portafolio/caso-de-estudio.md) ·
+[Case study in English](docs/portafolio/case-study.en.md) ·
 [Ficha para portafolio](docs/portafolio/tarjeta.md)
 
 ![Portada de Brisa con el mensaje «Hay mucho por vivir» y acceso al catálogo.](docs/portafolio/capturas/brisa-portada.webp)

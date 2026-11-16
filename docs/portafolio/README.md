@@ -7,6 +7,8 @@ para poder integrarlo también a un sitio de portafolio personal.
 
 ## Contenido listo
 
+- [Case study in English](case-study.en.md): traducción completa, incluidos
+  enlaces y textos alternativos. La interfaz de las capturas sigue en español.
 - [Tarjeta del proyecto](tarjeta.md): título, resumen, tecnologías y enlaces.
 - [Caso de estudio](caso-de-estudio.md): reto, solución, decisiones,
   comprobaciones de experiencia y límites.
@@ -18,11 +20,11 @@ para poder integrarlo también a un sitio de portafolio personal.
 - [Ver demo](https://demo-brisa.fmejiadev.com/).
 - [Ver código](https://github.com/franciscomh58/brisa-seguros-demo).
 
-Ambos destinos se abrieron en navegador sin iniciar sesión el 2026-10-23. El enlace al demo
-apunta a la raíz: el acceso directo a `/cotizador?seguro=auto-individual` mostró
-un 404 de Azure. La navegación interna desde la portada sí permitió completar
-la simulación. Corregir y volver a verificar las rutas profundas en el proyecto
-de despliegue; este paquete no modifica la configuración del alojamiento.
+El enlace al demo apunta al dominio actual del proyecto. El usuario confirmó
+el funcionamiento del demo el 2026-11-15. La corrección del acceso directo al
+cotizador está incluida en `web/public/staticwebapp.config.json` del código fuente.
+Las comprobaciones de navegador de las capturas corresponden al 2026-10-23;
+esta actualización documental no las presenta como pruebas nuevas.
 
 ## Capturas y uso
 
