@@ -1,0 +1,15 @@
+{
+  "slug": "brisa",
+  "repo": "franciscomh58/brisa-seguros-demo",
+  "branch": "master",
+  "demo": "https://demo-brisa.fmejiadev.com/",
+  "title": "Brisa",
+  "summary": {
+    "es": "Experiencia web de seguros con nueve productos, un cotizador de muestra y un blog.",
+    "en": "An insurance web experience with nine products, a sample quote flow and a blog."
+  },
+  "tags": ["Angular", "TypeScript", "Tailwind CSS"],
+  "type": "app",
+  "status": "terminado",
+  "color": ["#EDF4EC", "#BEDBC5", "#315C46"]
+}

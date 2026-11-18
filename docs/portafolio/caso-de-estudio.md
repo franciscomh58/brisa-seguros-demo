@@ -1,85 +1,64 @@
-# Brisa · Una experiencia para explorar seguros
+# Brisa · Explorar seguros con claridad
 
-Español · [English](case-study.en.md)
+Brisa es una demo ficticia para personas que quieren explorar opciones de protección personal o empresarial. Reúne un catálogo, un cotizador de muestra y un blog en un recorrido sin datos personales. En este caso explico las decisiones que dan forma a la experiencia y sus límites.
 
-Brisa es un proyecto ficticio de portafolio que reúne un catálogo de seguros,
-una simulación de cotización y contenido editorial en una misma experiencia.
-Su propósito es mostrar cómo una interfaz puede acompañar a una persona desde
-la exploración de un producto hasta un resultado de ejemplo, manteniendo
-visibles los límites de la demostración.
+[Ver demo](https://demo-brisa.fmejiadev.com/) · [Ver código](https://github.com/franciscomh58/brisa-seguros-demo)
 
-[Ver demo](https://demo-brisa.fmejiadev.com/) ·
-[Ver código](https://github.com/franciscomh58/brisa-seguros-demo)
-
-![Portada de Brisa con el mensaje «Hay mucho por vivir» y acceso al catálogo.](capturas/brisa-portada.webp)
+![Portada de Brisa con acceso al catálogo de seguros](capturas/brisa-portada.webp)
 
 ## El reto
 
-Un catálogo con necesidades personales y empresariales puede volverse difícil
-de recorrer si cada producto utiliza una estructura distinta. El reto fue
-organizar nueve seguros con una navegación reconocible, detalles propios y
-un siguiente paso claro. El visitante debe entender qué está explorando y
-poder probar el recorrido sin introducir información personal ni confundir
-el resultado con una oferta comercial.
+Explorar seguros personales y empresariales exige comparar necesidades distintas sin perder el contexto. El reto era ordenar nueve productos y explicar qué puede probar una persona en una demo ficticia.
+
+- Organizar nueve seguros con contenido propio y navegación coherente.
+- Conectar la explicación del producto con su simulación.
+- Permitir probar el recorrido sin datos personales.
+- Distinguir las opciones ilustrativas de una oferta real.
+
+La dificultad no estaba en mostrar muchas tarjetas, sino en que cada ficha aportara información útil y ofreciera un siguiente paso reconocible. La experiencia debía servir tanto a quien explora por primera vez como a quien llega con un producto en mente.
 
 ## La solución
 
-La experiencia comienza con una portada centrada en una idea de protección
-cercana. El catálogo conduce a nueve fichas con contenido específico,
-preguntas frecuentes y acceso al cotizador. Desde una ficha, el seguro llega
-preseleccionado para mantener el contexto de la navegación.
+Un catálogo conduce a fichas propias y a un cotizador compartido. La persona elige un escenario, una aseguradora ficticia y un paquete, y obtiene un resultado de ejemplo.
 
-El cotizador comparte un recorrido de tres pasos: elegir un escenario,
-seleccionar una aseguradora y un paquete, y revisar una simulación. Los campos
-cambian según el producto. En auto, por ejemplo, aparecen tipo de vehículo,
-año y uso. Tres aseguradoras ficticias y tres paquetes por seguro permiten
-explorar alternativas sin recurrir a tarifas reales. El blog añade cuatro
-artículos originales sobre movilidad, hogar, bienestar y negocios.
+![Resultado ficticio de auto con aseguradora y paquete](capturas/brisa-cotizador.webp)
 
-![Resultado de ejemplo para auto individual: Brisa Norte Demo, paquete Ampliado y un importe fijo ilustrativo.](capturas/brisa-cotizador.webp)
+Desde una ficha, el seguro llega preseleccionado al cotizador. Las preguntas se adaptan al producto: en auto aparecen tipo de vehículo, año y uso. Tres aseguradoras y tres paquetes por seguro permiten recorrer alternativas.
+
+El resultado conserva las selecciones y muestra un importe fijo, identificado como ficticio. Cuatro artículos originales amplían el recorrido con historias sobre movilidad, hogar, bienestar y negocios.
 
 ## Decisiones de implementación
 
-El proyecto utiliza Angular standalone, TypeScript y Tailwind CSS, con
-renderizado en el navegador. Los datos del catálogo y los componentes
-compartidos mantienen una estructura consistente entre listados, fichas y
-rutas. Un único cotizador concentra el flujo común y adapta las preguntas,
-evitando mantener una pantalla independiente para cada seguro.
+Elegí un solo cotizador con preguntas por producto para mantener un recorrido consistente. Centralizar el catálogo evita que las tarjetas, las fichas y las rutas describan productos diferentes.
 
-Las respuestas permanecen en memoria durante la interacción. Los importes
-son valores fijos de muestra; no dependen de una evaluación de riesgo. Las
-fotografías ilustrativas se sirven como WebP y los logos como SVG locales.
-La paleta bosque, salvia y marfil acompaña el contenido sin competir con él.
+- Compartir componentes para mantener la navegación y los estados.
+- Adaptar preguntas desde datos para evitar nueve formularios separados.
+- Mantener respuestas en memoria para no almacenar información personal.
+- Servir imágenes optimizadas y locales para reducir su peso.
+
+Los importes son ejemplos fijos: las respuestas no calculan riesgo ni elegibilidad. Esta decisión permite mostrar la interacción sin simular un proceso comercial que el proyecto no implementa.
 
 ## Experiencia y accesibilidad
 
-La presentación combina jerarquías de texto claras, botones identificables
-y una composición que se reorganiza en móvil. En la revisión de la versión
-publicada se comprobó el foco visible al llegar por teclado al control de
-movimiento, la pausa de la portada y el cierre del menú móvil con Escape,
-con devolución del foco al botón. Los campos del escenario de auto tienen
-etiquetas asociadas y el resultado conserva las selecciones realizadas.
+La composición se adapta al móvil y conserva etiquetas claras. Se comprobaron el foco visible, la pausa de movimiento y el cierre del menú con Escape en el recorrido revisado.
 
-Estas comprobaciones describen comportamientos concretos del recorrido
-revisado; no equivalen a una certificación de accesibilidad. Las capturas
-muestran el producto real en escritorio y en una ventana móvil.
+![Ficha de auto en móvil con acceso a la simulación](capturas/brisa-detalle-movil.webp)
 
-![Ficha de auto individual en móvil, con descripción, botón de simulación y fotografía ilustrativa.](capturas/brisa-detalle-movil.webp)
+La revisión publicada comprobó que Escape devuelve el foco al botón del menú y que los campos de auto tienen etiquetas asociadas. El control de la portada permite pausar su movimiento.
+
+Estas comprobaciones corresponden al recorrido documentado en octubre de 2026. Las capturas muestran esa versión real del producto; no representan una certificación de accesibilidad ni una auditoría completa.
 
 ## Resultado y límites
 
-El resultado es una demostración navegable de exploración, simulación y
-lectura. El repositorio público permite consultar su implementación y la
-procedencia de los recursos. La entrega comunica decisiones técnicas y
-comportamientos observables, sin atribuir métricas de conversión ni resultados
-comerciales.
+La demo permite explorar nueve seguros, simular opciones y leer cuatro artículos. La verificación del 15 de noviembre de 2026 aprobó 34 pruebas, la compilación y los checks del catálogo y blog.
 
-Brisa y sus aseguradoras son ficticias. No hay backend, persistencia de
-respuestas, envío de formularios, contratación ni pagos; el contacto es
-demostrativo. El cotizador utiliza importes fijos de muestra y no evalúa riesgo
-ni elegibilidad. El proyecto no ofrece cotizaciones reales ni permite contratar
-coberturas.
+- Sin backend, persistencia de respuestas ni envío de formularios.
+- Importes, aseguradoras y prestaciones exclusivamente ilustrativos.
+- Sin evaluación de riesgo, contratación ni pagos.
+- Contacto demostrativo y sin métricas comerciales atribuidas.
 
-![Página completa del blog de Brisa con cuatro artículos y sus portadas ilustradas.](capturas/brisa-blog.webp)
+El resultado permite evaluar el recorrido y sus decisiones con código público y recursos documentados. La verificación técnica acredita el alcance probado, sin afirmar resultados de negocio ni sustituir pruebas con usuarios.
 
-[Volver a la ficha del proyecto](tarjeta.md)
+[English](case-study.en.md)
+
+[Volver a la ficha](tarjeta.md)

@@ -15,7 +15,8 @@ reales.
 ![Portada de Brisa con el mensaje «Hay mucho por vivir» y acceso al catálogo.](docs/portafolio/capturas/brisa-portada.webp)
 
 El [paquete de presentación](docs/portafolio/README.md) contiene el caso de
-estudio, cuatro capturas reales y las indicaciones para incorporarlo a un
+estudio bilingüe, tres capturas para Texto y Libro y [ficha.json](docs/portafolio/ficha.json),
+siguiendo la [guía editorial](docs/referencias/guia-caso-de-estudio.md). Incluye las indicaciones para incorporarlo a un
 portafolio personal. Describe el recorrido, las decisiones técnicas y los
 límites de la demostración.
 

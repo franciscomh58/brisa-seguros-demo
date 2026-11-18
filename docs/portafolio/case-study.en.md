@@ -1,85 +1,64 @@
-# Brisa · An experience for exploring insurance
+# Brisa · Exploring insurance with clarity
 
-[Español](caso-de-estudio.md) · English
+Brisa is a fictional demo for people exploring personal or business protection options. It combines a catalog, a sample quote flow, and a blog without asking for personal information. This case study explains the decisions behind the experience and its limitations.
 
-Brisa is a fictional portfolio project that brings together an insurance
-catalog, a quote simulation, and editorial content in a single experience.
-Its purpose is to show how an interface can guide someone from exploring a
-product to viewing an example result, while making the limitations of the
-demonstration clear.
+[View demo](https://demo-brisa.fmejiadev.com/) · [View code](https://github.com/franciscomh58/brisa-seguros-demo)
 
-[View demo](https://demo-brisa.fmejiadev.com/) ·
-[View code](https://github.com/franciscomh58/brisa-seguros-demo)
-
-![Brisa landing page with the message “There is so much to live for” and a link to the insurance catalog. The interface is in Spanish.](capturas/brisa-portada.webp)
+![Brisa landing page with access to the insurance catalog](capturas/brisa-portada.webp)
 
 ## The challenge
 
-A catalog covering personal and business needs can become difficult to
-navigate when every product uses a different structure. The challenge was
-to organize nine insurance products around familiar navigation, dedicated
-details, and a clear next step. Visitors should understand what they are
-exploring and be able to try the journey without entering personal information
-or mistaking the result for a commercial offer.
+Personal and business insurance involve different needs. The challenge was to organize nine products without losing context and explain what visitors can try in a fictional demo.
+
+- Organize nine products with distinct content and consistent navigation.
+- Connect each product explanation to its simulation.
+- Let visitors try the journey without personal information.
+- Make illustrative options clearly distinct from real offers.
+
+The challenge went beyond displaying cards: each product page needed useful information and a recognizable next step. The experience had to support both first-time exploration and visitors who already had a product in mind.
 
 ## The solution
 
-The experience opens with a landing page built around an approachable idea
-of protection. The catalog leads to nine product pages with specific content,
-frequently asked questions, and access to the quote simulator. Entering from
-a product page preselects that insurance product, preserving the visitor's
-navigation context.
+A catalog leads to dedicated product pages and a shared quote flow. Visitors choose a scenario, a fictional insurer, and a package, then review an example result.
 
-The simulator follows a shared three-step journey: choose a scenario,
-select an insurer and a package, and review the simulation. Fields adapt to
-the product. For car insurance, for example, they ask for vehicle type, year,
-and use. Three fictional insurers and three packages per product make it
-possible to explore alternatives without using real rates. The blog adds
-four original articles about mobility, home, wellbeing, and business.
+![Sample car quote with a fictional insurer and package](capturas/brisa-cotizador.webp)
 
-![Example result for individual car insurance: Brisa Norte Demo, the Ampliado package, and a fixed illustrative amount. The interface is in Spanish.](capturas/brisa-cotizador.webp)
+Entering from a product page preselects that insurance product. Questions adapt to the product: car insurance asks about vehicle type, year, and use. Three insurers and three packages per product provide alternatives to explore.
+
+The result retains the selections and displays a fixed amount explicitly labeled as fictional. Four original articles extend the journey with stories about mobility, home, wellbeing, and business.
 
 ## Implementation decisions
 
-The project uses Angular standalone components, TypeScript, and Tailwind CSS,
-with rendering in the browser. Centralized catalog data and shared components
-maintain a consistent structure across listings, product pages, and routes.
-A single simulator handles the common flow and adapts its questions, avoiding
-the need to maintain a separate screen for each insurance product.
+I chose one quote flow with product-specific questions to keep the journey consistent. A centralized catalog keeps cards, product pages, and routes aligned.
 
-Answers remain in memory during the interaction. Amounts are fixed sample
-values and do not depend on a risk assessment. Illustrative photographs are
-served as WebP files, and logos are local SVG assets. A forest green, sage,
-and ivory palette supports the content without competing with it.
+- Share components to keep navigation and interface states consistent.
+- Define questions in data to avoid nine separate forms.
+- Keep answers in memory to avoid storing personal information.
+- Serve optimized local images to reduce their file size.
+
+Amounts are fixed examples: answers do not calculate risk or eligibility. This makes the interaction tangible without pretending to implement a commercial process that the project does not support.
 
 ## Experience and accessibility
 
-The presentation combines clear text hierarchy, recognizable buttons, and a
-layout that reorganizes on mobile. A review of the published version checked
-visible keyboard focus on the motion control, pausing the landing animation,
-and closing the mobile menu with Escape, returning focus to its button. The
-car scenario fields have associated labels, and the result retains the
-selections made during the flow.
+The layout adapts to mobile and retains clear labels. Visible focus, the motion pause control, and closing the menu with Escape were checked in the reviewed journey.
 
-These checks describe specific behaviors in the reviewed journey; they do
-not constitute an accessibility certification. The screenshots show the real
-product on desktop and in a mobile viewport.
+![Mobile car insurance page with access to the quote flow](capturas/brisa-detalle-movil.webp)
 
-![Individual car insurance product page on mobile, with a description, simulation button, and illustrative photograph. The interface is in Spanish.](capturas/brisa-detalle-movil.webp)
+The published-version review checked that Escape returns focus to the menu button and that car scenario fields have associated labels. The landing page control lets visitors pause its motion.
+
+These checks apply to the journey documented in October 2026. Screenshots show that real version of the product; they do not represent accessibility certification or a complete audit.
 
 ## Outcome and limitations
 
-The result is a navigable demonstration of product discovery, simulation,
-and reading. The public repository provides access to the implementation
-and asset provenance. This presentation explains technical decisions and
-observable behaviors without claiming conversion metrics or business results.
+The demo covers nine products, a quote flow, and four articles. Verification on November 15, 2026 passed 34 tests, the production build, and the catalog and blog checks.
 
-Brisa and its insurers are fictional. There is no backend, answer persistence,
-form submission, policy purchase, or payment processing; the contact section
-is for demonstration purposes. The quote simulator uses fixed sample amounts
-and does not assess risk or eligibility. The project does not provide real
-insurance quotes or allow visitors to purchase coverage.
+- No backend, answer persistence, or form submission.
+- Amounts, insurers, and benefits are illustrative examples.
+- No risk assessment, policy purchase, or payment processing.
+- Demonstration-only contact section and no claimed business metrics.
 
-![Full Brisa blog page showing four articles and their illustrative cover images. The interface is in Spanish.](capturas/brisa-blog.webp)
+The result makes the journey and its decisions available for review through public code and documented assets. Technical verification supports the tested scope without claiming business outcomes or replacing user research.
 
-[Back to the project summary (Spanish)](tarjeta.md)
+[Español](caso-de-estudio.md)
+
+[Back to the project summary](tarjeta.md)
