@@ -1,5 +1,15 @@
 # Assets
 
+## Brisa site brand
+
+The reusable site logo is in `web/public/logos/brisa/`: `brisa-principal`,
+`brisa-claro`, `brisa-monocromo`, and their `brisa-simbolo-` counterparts.
+Each has an outlined SVG and a transparent PNG. These formalize the existing
+Brisa wordmark and shield from the interface, rather than representing a real insurer.
+IBM Plex Sans lettering is converted to paths; retain `web/public/fonts/OFL.txt`.
+See [brand variants and usage](docs/marca/README.md) for sizes and accessibility.
+The site uses the primary logo in its header and the light variant in its footer.
+
 This demo uses fictional, generated illustrations. People, homes, businesses,
 brands, insurance scenarios, and prices do not represent real customers,
 companies, products, or offers.

@@ -142,30 +142,12 @@ app-icon {
 .brand {
   display: inline-flex;
   align-items: center;
-  gap: 11px;
-  font-size: 35px;
-  font-weight: 600;
-  letter-spacing: -1.8px;
-  line-height: 0.95;
 }
-.brand-mark {
-  width: 43px;
-  height: 50px;
-  display: grid;
-  place-items: center;
-  color: var(--blue);
-}
-.brand-mark svg {
-  width: 39px;
-  height: 42px;
-  stroke-width: 1.9;
-}
-.brand-sub {
+.brand-logo {
   display: block;
-  font-size: 9px;
-  font-weight: 500;
-  letter-spacing: 3px;
-  margin-top: 7px;
+  width: 144px;
+  height: 50px;
+  object-fit: contain;
 }
 .main-nav {
   display: flex;
@@ -720,9 +702,6 @@ a.product-card:hover {
   grid-template-columns: 1fr 1fr 1fr;
   padding-bottom: 43px;
   gap: 30px;
-}
-.brand-footer .brand-mark {
-  color: var(--sky);
 }
 .footer-top p {
   color: #c4d3c5;
@@ -1457,12 +1436,9 @@ legend {
   .header-inner {
     height: 83px;
   }
-  .brand {
-    font-size: 30px;
-  }
-  .brand-mark svg {
-    width: 34px;
-    height: 38px;
+  .brand-logo {
+    width: 128px;
+    height: 45px;
   }
   .mobile-toggle {
     display: flex;

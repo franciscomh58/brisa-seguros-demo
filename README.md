@@ -1,5 +1,9 @@
 # Brisa · demo de seguros
 
+![Brisa seguros](web/public/logos/brisa/brisa-principal.svg)
+
+[Logos de marca en SVG y PNG y guía de uso](docs/marca/README.md).
+
 Demo ficticio de portafolio con nueve fichas de seguros, una simulación de
 cotización y cuatro artículos originales. Brisa, las aseguradoras, escenarios
 y precios son ejemplos; no representan compañías, productos ni cotizaciones
