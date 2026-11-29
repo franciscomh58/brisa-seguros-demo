@@ -46,7 +46,7 @@ La composición se adapta al móvil y conserva etiquetas claras. Se comprobaron 
 
 La revisión publicada comprobó que Escape devuelve el foco al botón del menú y que los campos de auto tienen etiquetas asociadas. El control de la portada permite pausar su movimiento.
 
-Estas comprobaciones corresponden al recorrido documentado en octubre de 2026. Las capturas muestran esa versión real del producto; no representan una certificación de accesibilidad ni una auditoría completa.
+Las comprobaciones de accesibilidad corresponden al recorrido documentado en octubre de 2026. Las capturas se renovaron el 29 de noviembre desde el demo local para mostrar la marca Brisa en el horizonte. No representan una certificación de accesibilidad ni una auditoría completa.
 
 ## Resultado y límites
 

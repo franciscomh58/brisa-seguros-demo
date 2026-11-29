@@ -10,7 +10,7 @@ Brisa is a fictional demo for people exploring personal or business protection o
 
 Personal and business insurance involve different needs. The challenge was to organize nine products without losing context and explain what visitors can try in a fictional demo.
 
-- Organize nine products with distinct content and consistent navigation.
+- Organize nine products with unique content and consistent navigation.
 - Connect each product explanation to its simulation.
 - Let visitors try the journey without personal information.
 - Make illustrative options clearly distinct from real offers.
@@ -46,7 +46,7 @@ The layout adapts to mobile and retains clear labels. Visible focus, the motion 
 
 The published-version review checked that Escape returns focus to the menu button and that car scenario fields have associated labels. The landing page control lets visitors pause its motion.
 
-These checks apply to the journey documented in October 2026. Screenshots show that real version of the product; they do not represent accessibility certification or a complete audit.
+The accessibility checks apply to the journey documented in October 2026. Screenshots were refreshed on November 29 using the local demo to show the Brisa en el horizonte brand. They do not represent accessibility certification or a complete audit.
 
 ## Outcome and limitations
 

@@ -25,10 +25,25 @@ Las tecnologías se declaran sólo en `ficha.json`, no en el texto del caso.
 
 Todas usan calidad 80 y fondo marfil real del demo, pesan menos de 250 kB y
 reservan el 15 % inferior para el pie del libro. La captura móvil se centra
-en el lienzo horizontal sin estirar la interfaz. Las imágenes proceden de las
-capturas reales del 2026-10-23: se adaptó su presentación, no se tomaron nuevas.
+en el lienzo horizontal sin estirar la interfaz. Las imágenes se tomaron de nuevo
+el **2026-11-29** desde el demo local del repositorio público, con el logo
+**Brisa en el horizonte**. Sustituyen las capturas anteriores de octubre.
 La captura de página completa del blog queda fuera del paquete para evitar
 recortes en el libro. Los maestros se conservan en el archivo privado.
+
+Se usó un viewport de 1440 × 900 para portada y cotizador, y 390 × 844 para
+la ficha móvil, sin capturar página completa. El navegador entregó imágenes
+de 1425 × 891 y 375 × 811 respectivamente; se mantuvo su proporción al
+componer los lienzos de 1600 × 1000. No se afirma una captura móvil de densidad 2x.
+
+La portada se capturó con movimiento pausado y recursos cargados. El cotizador
+muestra auto sedán de 2023, uso personal, Brisa Norte Demo y paquete Ampliado,
+con 650 MXN/mes como importe ficticio fijo. La ficha móvil es la de auto individual.
+Los tres WebP pesan 68,966, 32,902 y 29,666 bytes, en el orden de la tabla.
+
+La captura local representa el código disponible para esta entrega; no
+certifica que el despliegue público ya incluya el nuevo logo. Tras publicar
+el commit de imágenes, volver a ejecutar sync para que el portafolio las importe.
 
 ## Incorporación al portafolio
 
