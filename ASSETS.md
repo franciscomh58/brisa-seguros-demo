@@ -4,8 +4,11 @@
 
 The reusable site logo is in `web/public/logos/brisa/`: `brisa-principal`,
 `brisa-claro`, `brisa-monocromo`, and their `brisa-simbolo-` counterparts.
-Each has an outlined SVG and a transparent PNG. These formalize the existing
-Brisa wordmark and shield from the interface, rather than representing a real insurer.
+Each has an outlined SVG and a transparent PNG. The approved “Brisa en el
+horizonte” concept combines a lowercase b, a sun and a coastal horizon.
+The visual direction was explored with ImageGen and selected by the user;
+the final mark is native SVG, not an embedded generated bitmap. It identifies
+the fictional demo, not a real insurer. The favicon uses this same mark.
 IBM Plex Sans lettering is converted to paths; retain `web/public/fonts/OFL.txt`.
 See [brand variants and usage](docs/marca/README.md) for sizes and accessibility.
 The site uses the primary logo in its header and the light variant in its footer.
@@ -64,6 +67,6 @@ The app also includes this local site icon:
 
 | ID | Exported file | SHA-256 |
 |---|---|---|
-| `favicon` | `web/public/favicon.svg` | `3c4c56361cea026ebebd1efac1bcb8154fd56865d76ff31ce07f0d3ed6feffe3` |
+| `favicon` | `web/public/favicon.svg` | `316ac3de36a61a893bea91fce34cb032925eff9713e7a825fa99a552e2e94d06` |
 
 No code license is declared by this asset inventory.

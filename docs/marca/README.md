@@ -1,8 +1,10 @@
 # Marca Brisa
 
-Identidad ficticia del demo. El logo formaliza la marca ya presente en la
-interfaz: nombre en minúsculas, descriptor SEGUROS y escudo con una marca de
-protección. Conserva la tipografía IBM Plex Sans y la paleta bosque/salvia.
+Identidad ficticia del demo. Dirección aprobada: **Brisa en el horizonte**
+(opción 4, 2026-11-29). Una “b” contiene un sol y una línea costera ondulada:
+el nombre de la marca se une a la tranquilidad y la idea de seguir viviendo.
+Conserva el descriptor SEGUROS, la paleta bosque/salvia y una composición
+horizontal compacta para la interfaz.
 
 ## Archivos
 
@@ -25,9 +27,17 @@ Los PNG horizontales miden 1600 × 560 y los símbolos 512 × 512. Todos tienen
 fondo transparente. Para la web usar preferentemente SVG; no cargar PNG grandes
 en la cabecera. Los recursos claros necesitan un fondo oscuro para ser visibles.
 
+Comprobación de silueta a 16, 24, 32, 48 y 64 px:
+
+![Símbolo de Brisa a cinco tamaños pequeños](tamanos.png)
+
+En los tamaños menores predomina la “b”; el detalle del sol se aprecia mejor
+desde 32 px. El favicon conserva el símbolo completo.
+
 ## Integración y accesibilidad
 
 Cabecera: `/logos/brisa/brisa-principal.svg`. Pie: `/logos/brisa/brisa-claro.svg`.
+El favicon `/favicon.svg` utiliza el mismo símbolo sobre marfil.
 Se reserva un espacio de 144 × 50 px y `object-fit: contain`, manteniendo
 proporción y foco del enlace de inicio. El enlace lleva el nombre accesible;
 la imagen dentro utiliza alt vacío para evitar repetición.
@@ -39,8 +49,9 @@ continúan identificando a las aseguradoras ficticias del cotizador.
 
 ## Procedencia
 
-SVG nativo basado en el escudo existente de `shared/icon.ts`, con el nombre
-de marca de la interfaz. Tipografía IBM Plex Sans convertida a trazos; conservar
+Concepto visual explorado con ImageGen y seleccionado por el usuario. Símbolo
+reconstruido en SVG nativo, sin incrustar la lámina rasterizada. Se conservó
+IBM Plex Sans para el nombre de marca, convertido a trazos; conservar
 `web/public/fonts/OFL.txt`. Los PNG se exportan desde esos mismos SVG.
 No se establece una licencia nueva ni se representa una aseguradora real.
 
