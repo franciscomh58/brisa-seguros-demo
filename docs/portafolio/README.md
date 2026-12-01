@@ -21,7 +21,7 @@ Las tecnologías se declaran sólo en `ficha.json`, no en el texto del caso.
 |---|---|---|
 | `brisa-portada.webp` | 1600 × 1000 WebP | Portada de Brisa con acceso al catálogo de seguros |
 | `brisa-cotizador.webp` | 1600 × 1000 WebP | Resultado ficticio de auto con aseguradora y paquete |
-| `brisa-detalle-movil.webp` | 1600 × 1000 WebP | Ficha de auto en móvil con acceso a la simulación |
+| `brisa-detalle-movil.webp` | 780 × 1688 WebP (vertical) | Ficha de auto en móvil con acceso a la simulación |
 
 Todas usan calidad 80 y fondo marfil real del demo, pesan menos de 250 kB y
 reservan el 15 % inferior para el pie del libro. La captura móvil se centra
@@ -44,6 +44,11 @@ Los tres WebP pesan 68,966, 32,902 y 29,666 bytes, en el orden de la tabla.
 La captura local representa el código disponible para esta entrega; no
 certifica que el despliegue público ya incluya el nuevo logo. Tras publicar
 el commit de imágenes, volver a ejecutar sync para que el portafolio las importe.
+
+El **2026-12-01** la ficha móvil se reemplazó por una captura vertical sin
+lienzo: 390 × 844 a densidad 2 (780 × 1688), tomada del demo público
+(`/seguros/auto-individual`, parte superior). El portafolio la muestra dentro
+de un teléfono en el libro y en la portada móvil.
 
 ## Incorporación al portafolio
 
