@@ -42,7 +42,7 @@ Amounts are fixed examples: answers do not calculate risk or eligibility. This m
 
 The layout adapts to mobile and retains clear labels. Visible focus, the motion pause control, and closing the menu with Escape were checked in the reviewed journey.
 
-![Mobile car insurance page with access to the quote flow](capturas/brisa-detalle-movil.webp)
+![Mobile car insurance page with access to the quote flow](capturas/brisa-detalle-movil.webp "phone")
 
 The published-version review checked that Escape returns focus to the menu button and that car scenario fields have associated labels. The landing page control lets visitors pause its motion.
 

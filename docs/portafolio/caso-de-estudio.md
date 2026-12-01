@@ -42,7 +42,7 @@ Los importes son ejemplos fijos: las respuestas no calculan riesgo ni elegibilid
 
 La composición se adapta al móvil y conserva etiquetas claras. Se comprobaron el foco visible, la pausa de movimiento y el cierre del menú con Escape en el recorrido revisado.
 
-![Ficha de auto en móvil con acceso a la simulación](capturas/brisa-detalle-movil.webp)
+![Ficha de auto en móvil con acceso a la simulación](capturas/brisa-detalle-movil.webp "phone")
 
 La revisión publicada comprobó que Escape devuelve el foco al botón del menú y que los campos de auto tienen etiquetas asociadas. El control de la portada permite pausar su movimiento.
 
