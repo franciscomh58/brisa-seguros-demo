@@ -50,6 +50,12 @@ lienzo: 390 × 844 a densidad 2 (780 × 1688), tomada del demo público
 (`/seguros/auto-individual`, parte superior). El portafolio la muestra dentro
 de un teléfono en el libro y en la portada móvil.
 
+El **2026-12-01** también se tomaron de nuevo la portada y el cotizador, sin
+lienzo ni barra de desplazamiento: ventana de 1600 × 1000 a densidad 1 en el
+demo público, con las fuentes cargadas y movimiento reducido. El cotizador
+conserva el mismo escenario (auto sedán 2023, uso personal, Brisa Norte Demo,
+Ampliado, 650 MXN/mes). El portafolio pone el marco de navegador.
+
 ## Incorporación al portafolio
 
 1. Revisar `ficha.json`: repo `franciscomh58/brisa-seguros-demo`, rama `master`,
